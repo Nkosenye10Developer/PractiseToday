@@ -1,0 +1,7 @@
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\bin\Debug\SongIteratorator.exe.config
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\bin\Debug\SongIteratorator.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\bin\Debug\SongIteratorator.pdb
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\obj\Debug\SongIteratorator.csproj.AssemblyReference.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\obj\Debug\SongIteratorator.csproj.CoreCompileInputs.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\obj\Debug\SongIteratorator.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\SongIteratorator\SongIteratorator\obj\Debug\SongIteratorator.pdb

@@ -1,0 +1,8 @@
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\bin\Debug\ProxyPatternPractise.exe.config
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\bin\Debug\ProxyPatternPractise.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\bin\Debug\ProxyPatternPractise.pdb
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\obj\Debug\ProxyPatternPractise.csproj.AssemblyReference.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\obj\Debug\ProxyPatternPractise.csproj.CoreCompileInputs.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\obj\Debug\ProxyPatternPractise.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\obj\Debug\ProxyPatternPractise.pdb
+C:\Users\HOME-PC\Downloads\ONT Practicals\ProxyPatternPractise\ProxyPatternPractise\obj\Debug\ProxyPatternPractise.exe.config

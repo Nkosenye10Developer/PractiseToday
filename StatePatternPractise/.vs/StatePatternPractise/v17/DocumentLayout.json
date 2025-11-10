@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|c:\\users\\home-pc\\downloads\\ont practicals\\practisetoday\\statepatternpractise\\statepatternpractise\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\drivestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\drivestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\reversestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\reversestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\neutralstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\neutralstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\parkstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\parkstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\statepatternpractise\\icargearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC1D3C9-98B5-4713-BABF-340B190A31ED}|StatePatternPractise\\StatePatternPractise.csproj|solutionrelative:statepatternpractise\\icargearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReverseState.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ReverseState.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\ReverseState.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ReverseState.cs",
+              "RelativeToolTip": "StatePatternPractise\\ReverseState.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T21:00:23.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ParkState.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ParkState.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\ParkState.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ParkState.cs",
+              "RelativeToolTip": "StatePatternPractise\\ParkState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:59:14.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NeutralState.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\NeutralState.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\NeutralState.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\NeutralState.cs",
+              "RelativeToolTip": "StatePatternPractise\\NeutralState.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:59:12.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICarGearState.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ICarGearState.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\ICarGearState.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\ICarGearState.cs",
+              "RelativeToolTip": "StatePatternPractise\\ICarGearState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:51:43.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DriveState.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\DriveState.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\DriveState.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\DriveState.cs",
+              "RelativeToolTip": "StatePatternPractise\\DriveState.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:51:29.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\Car.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\Car.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\Car.cs",
+              "RelativeToolTip": "StatePatternPractise\\Car.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:50:05.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\Program.cs",
+              "RelativeDocumentMoniker": "StatePatternPractise\\Program.cs",
+              "ToolTip": "C:\\Users\\HOME-PC\\Downloads\\ONT Practicals\\PractiseToday\\StatePatternPractise\\StatePatternPractise\\Program.cs",
+              "RelativeToolTip": "StatePatternPractise\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:30:53.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

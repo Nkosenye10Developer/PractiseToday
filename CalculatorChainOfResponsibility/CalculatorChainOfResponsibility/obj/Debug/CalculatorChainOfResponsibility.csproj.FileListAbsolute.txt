@@ -1,0 +1,8 @@
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\bin\Debug\CalculatorChainOfResponsibility.exe.config
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\bin\Debug\CalculatorChainOfResponsibility.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\bin\Debug\CalculatorChainOfResponsibility.pdb
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\obj\Debug\CalculatorChainOfResponsibility.csproj.AssemblyReference.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\obj\Debug\CalculatorChainOfResponsibility.csproj.CoreCompileInputs.cache
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\obj\Debug\CalculatorChainOfResponsibility.exe
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\obj\Debug\CalculatorChainOfResponsibility.pdb
+C:\Users\HOME-PC\Downloads\ONT Practicals\CalculatorChainOfResponsibility\CalculatorChainOfResponsibility\obj\Debug\CalculatorChainOfResponsibility.exe.config
